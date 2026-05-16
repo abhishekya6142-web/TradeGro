@@ -1,0 +1,2 @@
+# TradeGro
+Paper trading 
